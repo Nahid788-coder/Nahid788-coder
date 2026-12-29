@@ -4,6 +4,8 @@
 
 I build fast, modern web and mobile applications using React, Node.js, and AI integrations.
 
+**Portfolio:** https://portfolio-coral-nu-78.vercel.app
+
 ---
 
 ## 🛠️ Tech Stack
@@ -41,7 +43,7 @@ I build fast, modern web and mobile applications using React, Node.js, and AI in
 ## 📫 Connect
 
 - Portfolio: [portfolio-coral-nu-78.vercel.app](https://portfolio-coral-nu-78.vercel.app)
-- LinkedIn: [linkedin.com/in/nahid-husaindoi](https://linkedin.com/in/nahid-husaindoi)
+- LinkedIn: [linkedin.com/in/nahid-doi](https://linkedin.com/in/nahid-doi)
 - Email: doiznahidhusain1234@gmail.com
 
 ---
