@@ -1,6 +1,6 @@
 # Hi, I'm Nahid Husain 👋
 
-**Full Stack Developer** based in India, open to remote opportunities with European companies.
+**Full Stack Developer** based in India, preparing to relocate to Germany — currently learning German toward B2.
 
 I build fast, modern web and mobile applications using React, Node.js, and AI integrations.
 
@@ -21,7 +21,16 @@ I build fast, modern web and mobile applications using React, Node.js, and AI in
 
 ---
 
-## 🚀 Full Stack Projects
+## ⭐ Featured Projects
+
+- **JARVIS Car Configurator** — 3D car design studio — [Live](https://jarvis-car-configurator.vercel.app)
+- **Aurora AI ChatBot** — multi-model AI chat, streaming replies, Supabase history — [Live](https://ai-chatbot-one-bice-57.vercel.app) · [Repo](https://github.com/Nahid788-coder/ai-chatbot)
+- **GitHub Explorer** — profile insights, compare developers, dev card — [Live](https://github-explorer-ashen-two.vercel.app) · [Repo](https://github.com/Nahid788-coder/github-explorer)
+- **Portfolio** — https://portfolio-coral-nu-78.vercel.app
+
+---
+
+## 🚀 More Projects
 
 | Project | Stack | Repo |
 |---------|-------|------|
